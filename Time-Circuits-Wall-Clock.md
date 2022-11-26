@@ -18,7 +18,9 @@ The body is made from wood; the front is a 6.5mm (0.25in) plywood panel, the res
 
 ![IMG_9606](https://user-images.githubusercontent.com/76924199/204100117-0130b7cb-fb35-4d62-80e9-6c9a6b4a7c7d.jpg)
 
-As for the 3D-printed parts: The three enclosures were glued together using industrial duct tape, with an offset of about 0.5cm (0.2in) to limit the clock's depth. On the back, I cut out some space for the control board. The whole thing as well as the face plates were spray painted using Rust-Oleum 271481 Universal All Surface Spray Paint, Forged Hammered Antique Pewter.
+The wood work was done by a professional. The final step was to paint the clock white, and to put up a photo print on adhesive film.
+
+As for the 3D-printed parts: The three inner enclosures were glued together using industrial duct tape, with an offset of about 0.5cm (0.2in) to limit the clock's depth. On the back, I cut out some space for the control board; be careful with the cutter, the material breaks very easily along the print layers. The whole thing as well as the face plates were spray painted using Rust-Oleum 271481 Universal All Surface Spray Paint, Forged Hammered Antique Pewter.
 
 ![processed-bc73fc63-353f-4a4d-8bca-9e554d9c6c18_i36KguoN](https://user-images.githubusercontent.com/76924199/204100473-c9e49008-bbae-47dd-92e0-0d3a165799e0.jpg)
 
@@ -30,7 +32,7 @@ The clock has an additional speedo display top left, a temperature and a light s
 
 There are three i2c breakouts on the control board, and they are used as follows:
 
-- the three displays are connected in parallel to a "hub" with soldered-on cable to the control board's first i2c socket;
+- the three displays are connected in parallel to a "hub" with a cable to the control board's first i2c socket;
 - the temperature and light sensors are daisy-chained, and the cable does not exceed 20cm (8in) from the control board's second i2c socket to the last sensor;
 - the speedo display is on the third i2c socket on the control board, cable length is about 20cm (8in).
 
