@@ -27,11 +27,11 @@ The clock has an additional speedo display top left, a temperature and a light s
 ![IMG_9608](https://user-images.githubusercontent.com/76924199/204100656-694719e1-5e24-4f05-b156-ca9cb2eee77e.jpg)
 ![IMG_9609](https://user-images.githubusercontent.com/76924199/204100668-afde5c6f-838b-4625-9627-8a5f8a45b3a2.jpg)
 
-The images don't show the final cabling. I had some transmission issues, so I made some changes; there are three i2c breakouts on the control board, and they are used as follows:
+The images don't show the final cabling. I had some transmission issues due to bus length, so I made some changes; there are three i2c breakouts on the control board, and they are used as follows:
 
--) the three displays are connected to a "hub" (3 JST XH sockets on a small PCB plus soldered-on cable to the control board's first i2c socket);
--) the temperature and light sensors are daisy-chained, and the cable does not exceed 20cm (8in) from the control board's second i2c socket to the last sensor;
--) the speedo display is on the third and last i2c socket on the control board.
+- the three displays are connected to a "hub" (3 JST XH sockets on a small PCB plus soldered-on cable to the control board's first i2c socket);
+- the temperature and light sensors are daisy-chained, and the cable does not exceed 20cm (8in) from the control board's second i2c socket to the last sensor;
+- the speedo display is on the third and last i2c socket on the control board, cable length is about 20cm (8in).
 
 
 
