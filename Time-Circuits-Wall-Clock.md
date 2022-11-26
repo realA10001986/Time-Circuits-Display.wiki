@@ -6,7 +6,7 @@ Final result:
 
 ![IMG_9613](https://user-images.githubusercontent.com/76924199/204099461-6499d8a4-4c8f-446c-b0a8-7ef13b558c67.jpg)
 
-The clock replaced a failing QLOCKTWO so I made it the exact same size, 40x40cm (15.75x15.75in). 
+The clock replaced a failing QLOCKTWO so I made it the exact same size, 40x40cm (15.75x15.75in). Total depth (wall to front) is 4.5cm (1.77in), the outer frame's depth is 2cm (0.8in) in total.
 
 The body is made from wood; the front is a 6.5mm (0.25in) plywood panel, the rest is made from birch, resulting in very low weight.
 
@@ -18,7 +18,7 @@ The body is made from wood; the front is a 6.5mm (0.25in) plywood panel, the res
 
 ![IMG_9606](https://user-images.githubusercontent.com/76924199/204100117-0130b7cb-fb35-4d62-80e9-6c9a6b4a7c7d.jpg)
 
-As for the 3D-printed parts: The three enclosures were glued together using industrial duct tape, with an offset of about 0.5cm (0.2in) to limit the clock's depth. On the back, I cut out some space for the control board.
+As for the 3D-printed parts: The three enclosures were glued together using industrial duct tape, with an offset of about 0.5cm (0.2in) to limit the clock's depth. On the back, I cut out some space for the control board. The whole thing as well as the face plates were spray painted using Rust-Oleum 271481 Universal All Surface Spray Paint, Forged Hammered Antique Pewter.
 
 ![processed-bc73fc63-353f-4a4d-8bca-9e554d9c6c18_i36KguoN](https://user-images.githubusercontent.com/76924199/204100473-c9e49008-bbae-47dd-92e0-0d3a165799e0.jpg)
 
