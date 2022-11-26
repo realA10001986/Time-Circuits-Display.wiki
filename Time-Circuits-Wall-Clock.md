@@ -8,7 +8,7 @@ Final result:
 
 The clock replaced a failing QLOCKTWO so I made it the exact same size, 40x40cm (15.75x15.75in). 
 
-The body is made from wood; the front is a 6.5mm (0.25in) plywood panel, the rest is made from birch, resulting is a very low weight.
+The body is made from wood; the front is a 6.5mm (0.25in) plywood panel, the rest is made from birch, resulting in very low weight.
 
 ![processed-40f4864a-b98b-482a-9e27-5b484d93d226_LMPGnUEC](https://user-images.githubusercontent.com/76924199/204100106-654882a2-c7f1-4d9e-90fc-3248b95ae4be.jpg)
 ![processed-84ba7b18-83d1-4b46-9e31-6df70d2fc600_1shrtVM7](https://user-images.githubusercontent.com/76924199/204100108-aeffe268-9d24-4bb2-9c40-7f77790ac6b1.jpg)
@@ -18,7 +18,7 @@ The body is made from wood; the front is a 6.5mm (0.25in) plywood panel, the res
 
 ![IMG_9606](https://user-images.githubusercontent.com/76924199/204100117-0130b7cb-fb35-4d62-80e9-6c9a6b4a7c7d.jpg)
 
-As for the 3D-printed parts: The three enclosures were glued together using industrial duct tape, with an offset of about 0.5cm (0.2in) to make the clock not too deep. On the back, I cut out some space for the control board.
+As for the 3D-printed parts: The three enclosures were glued together using industrial duct tape, with an offset of about 0.5cm (0.2in) to limit the clock's depth. On the back, I cut out some space for the control board.
 
 ![processed-bc73fc63-353f-4a4d-8bca-9e554d9c6c18_i36KguoN](https://user-images.githubusercontent.com/76924199/204100473-c9e49008-bbae-47dd-92e0-0d3a165799e0.jpg)
 
@@ -34,7 +34,7 @@ There are three i2c breakouts on the control board, and they are used as follows
 - the temperature and light sensors are daisy-chained, and the cable does not exceed 20cm (8in) from the control board's second i2c socket to the last sensor;
 - the speedo display is on the third i2c socket on the control board, cable length is about 20cm (8in).
 
-The Enter key is made of a small PCB with a computer key switch soldered on, and a keycap on top. The white LED is housed in a Signal Construct SMK1089 LED holder.
+The Enter key is made of a small PCB with a computer keyboard switch soldered on, and a key cap on top. The white LED is housed in a Signal Construct SMK1089 LED holder.
 
-Apart from the other LEDs, I also removed the volume pot from the TCD control board; it protrudes unnecessarily, and it would be inaccessible.
+The control board's other LEDs were removed, as was the volume pot; it would be inaccessible anyway.
 
