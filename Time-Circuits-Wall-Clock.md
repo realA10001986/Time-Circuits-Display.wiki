@@ -18,12 +18,11 @@ The body is made from wood; the front is a 6.5mm (0.25in) plywood panel, the res
 
 ![IMG_9606](https://user-images.githubusercontent.com/76924199/204100117-0130b7cb-fb35-4d62-80e9-6c9a6b4a7c7d.jpg)
 
-As for the 3D-printed parts: The three enclosures were glued together using industrial duct tape, with an offset of about 1cm (0.4in) to make the clock not too deep. On the back, I cut out space for the control board.
+As for the 3D-printed parts: The three enclosures were glued together using industrial duct tape, with an offset of about 0.5cm (0.2in) to make the clock not too deep. On the back, I cut out some space for the control board.
 
 ![processed-bc73fc63-353f-4a4d-8bca-9e554d9c6c18_i36KguoN](https://user-images.githubusercontent.com/76924199/204100473-c9e49008-bbae-47dd-92e0-0d3a165799e0.jpg)
 
-The clock has an additional speedo display top left, a temperature and a light sensor.
-
+The clock has an additional speedo display top left, a temperature and a light sensor. The speedo display is an Adafruit 14-segment LED Alphanumeric Backpack (1910) with only two segments soldered on; the temperature sensor is an Adafruit MCP9808 (1782), and the light sensor is an Adafruit VEML7700 (4162).
 
 ![IMG_9624](https://user-images.githubusercontent.com/76924199/204110092-ad91ce4b-b1c7-4c77-a561-90c64fdc7aaf.jpg)
 
@@ -35,6 +34,7 @@ There are three i2c breakouts on the control board, and they are used as follows
 - the temperature and light sensors are daisy-chained, and the cable does not exceed 20cm (8in) from the control board's second i2c socket to the last sensor;
 - the speedo display is on the third i2c socket on the control board, cable length is about 20cm (8in).
 
+The Enter key is made of a small PCB with a computer key switch soldered on, and a keycap on top. The white LED is housed in a Signal Construct SMK1089 LED holder.
 
-
+Apart from the other LEDs, I also removed the volume pot from the TCD control board; it protrudes unnecessarily, and it would be inaccessible.
 
