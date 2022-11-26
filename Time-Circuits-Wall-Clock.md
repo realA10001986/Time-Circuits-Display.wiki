@@ -18,4 +18,9 @@ The body is made from wood; the front is a 6.5mm (0.25in) plywood panel, the res
 
 ![IMG_9606](https://user-images.githubusercontent.com/76924199/204100117-0130b7cb-fb35-4d62-80e9-6c9a6b4a7c7d.jpg)
 
+As for the 3D-printed parts: The three enclosures were glued together using industrial duct tape, with an offset of about 1cm (0.4in) to make the clock not too deep. On the back, I cut out space for the control board.
+
+![processed-bc73fc63-353f-4a4d-8bca-9e554d9c6c18_i36KguoN](https://user-images.githubusercontent.com/76924199/204100473-c9e49008-bbae-47dd-92e0-0d3a165799e0.jpg)
+
+
 
