@@ -23,3 +23,18 @@ Allen-Bradley 800T-D with 800T-XA switch block
 Handle:
 Lynx by East Penn Battery Brush (white)
 https://www.biketeile-service.de/en/electrics/battery/accessoriesforbatteries/3in1batterypostandterminalcleaner.html
+
+Pot button:
+Leviton 402-6616 Black
+
+Lights:
+Dialco vintage faceted green and red, 1" diameter. Good luck finding a green one ;)
+
+Label maker:
+Dymo Office Mate II Label Maker 1540 or Rotex 880, with matching font
+
+Labels:
+Back side: 9mm 
+Mushroom: 12mm 
+
+
