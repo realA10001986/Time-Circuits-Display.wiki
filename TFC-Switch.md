@@ -1,9 +1,8 @@
 
 (Skeleton page, more to come)
 
-![IMG_9781a](https://user-images.githubusercontent.com/76924199/226100003-0d392ad5-4524-4ac0-8e17-57b33353ba0c.jpg)
-![IMG_9783a](https://user-images.githubusercontent.com/76924199/226100008-0bafef82-fbfa-47b3-bd20-e2171c7b80c1.jpg)
-
+![Front](https://user-images.githubusercontent.com/76924199/226126083-88cd7d87-91e9-4cfa-ace2-7767ce4abbf1.jpg)
+![Back](https://user-images.githubusercontent.com/76924199/226126077-efb98bca-da7a-47a2-b8ae-669f21221fa5.jpg)
 
 Dayton Switch:
 https://www.grainger.com/product/DAYTON-Drum-Switch-Maintained-Reversing-2X442
