@@ -11,7 +11,8 @@ Screws for Dayton switch:
 - https://www.accu.co.uk/slotted-round-head-screws/368952-SFB-1-4-20-1-2-A2
 
 Box:
-Teko 384
+Allegedly originally Radio Shack 270-274, as shown in A-car in [Petersen Museum](https://www.petersen.org/back-to-the-future-dmc-delorean).
+Replacement: Teko 384
 - https://www.teko.it/uploads/manuali/pdf/384.pdf
 - https://www.soselectronic.com/en/products/teko/384-18-298999
 - https://www.anteipaolucci.it/contenitori-metallici/contenitore-in-alluminio-203x160x695mm-teko-384-7838.html#
@@ -30,7 +31,7 @@ Lights:
 - Dialco vintage faceted green and red pilot light, 1" diameter. Good luck finding a green one ;)
 
 Label maker:
-- Dymo Office Mate II Label Maker 1540 or Rotex 880, with matching font
+- Dymo Office Mate II Label Maker 1540 or Rotex 880, with matching font wheel
 
 Labels:
 - Back side: 9mm 
