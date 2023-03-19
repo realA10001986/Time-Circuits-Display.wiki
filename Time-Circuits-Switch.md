@@ -24,10 +24,10 @@ Lynx by East Penn Battery Brush (white)
 https://www.biketeile-service.de/en/electrics/battery/accessoriesforbatteries/3in1batterypostandterminalcleaner.html
 
 Pot button:
-Leviton 402-6616 Black
+Leviton 402-6616 Black (not depicted)
 
 Lights:
-Dialco vintage faceted green and red, 1" diameter. Good luck finding a green one ;)
+Dialco vintage faceted green and red pilot light, 1" diameter. Good luck finding a green one ;)
 
 Label maker:
 Dymo Office Mate II Label Maker 1540 or Rotex 880, with matching font
