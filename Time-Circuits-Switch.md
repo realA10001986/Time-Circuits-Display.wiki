@@ -20,7 +20,7 @@ Allen-Bradley 800T-D with 800T-XA switch block
 
 Handle:
 - Lynx by East Penn Battery Brush (white, needs painting) https://www.pepboys.com/lynx-battery-brush/product/9405475
-- Identical, distributed through Italian company "Lampa": https://www.biketeile-service.de/en/electrics/battery/accessoriesforbatteries/3in1batterypostandterminalcleaner.html
+- Identical shape, black, distributed through Italian company "Lampa": https://www.biketeile-service.de/en/electrics/battery/accessoriesforbatteries/3in1batterypostandterminalcleaner.html
 
 Pot button:
 - Leviton 402-6616 Black (not depicted)
