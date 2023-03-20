@@ -1,8 +1,10 @@
 
 (Skeleton page, more to come)
 
-![Front](https://user-images.githubusercontent.com/76924199/226126077-efb98bca-da7a-47a2-b8ae-669f21221fa5.jpg)
-![Back](https://user-images.githubusercontent.com/76924199/226126083-88cd7d87-91e9-4cfa-ace2-7767ce4abbf1.jpg)
+
+![Front](https://user-images.githubusercontent.com/76924199/226289785-13f291ed-f68e-47fa-9238-6234ffbb438f.jpg)
+![Back](https://user-images.githubusercontent.com/76924199/226289825-fefdacbc-91b6-43cc-ad7b-bf4feb496173.jpg)
+
 
 This switch is fully compatible with the Time Circuits Display. Rotating the handle fake-powers on/off the TCD, and the "RESET" button triggers a time travel.
 
