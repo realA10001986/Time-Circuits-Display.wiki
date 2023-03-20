@@ -29,7 +29,15 @@ For the screws that hold it in place, I used [those](https://www.accu.co.uk/slot
 
 Since the switch comes with a different type label, I sourced some replica stickers on ebay and attached them to a custom made aluminum plates. Dimensions are 88.0x32.0x0.5mm, corner radius 4mm.
 
-The acrylic glass is 102mm wide, and some 250mm in overall length. I bent it using a heat gun (160-170°C/320°F) and used the Dayton's original metal enclosure as a kind of mold; Put the metal enclosure, a suitable piece of acyrlic and a flat piece of wood into a machine vice, and carefully heat the acrylic (by moving the heat gun sideways, like in stripes) to bend it over the metal. Then cut of excess material (using a box cutter; with minimum pressure cut along the likes a few times, then break the glass over a sharp edge). When drilling holes, use a HSS (metal) drill, and drill at very low speed, with minimum pressure on the material. Also, don't forget to put some paper tape on the back side before drilling, this will prevent cracks. 
+The acrylic glass is 102mm wide, and some 250mm in overall length. I bent it using a heat gun (160-170°C/320°F) and used the Dayton's original metal enclosure as a kind of mold; Put the metal enclosure, a suitable piece of acyrlic and a flat piece of wood into a machine vice, and carefully heat the acrylic (by moving the heat gun sideways, like in stripes) to bend it evenly over the metal. Then cut of excess material (using a box cutter; with minimum pressure cut along the line a few times, then break the glass over a sharp edge). When drilling holes, use a HSS (metal) drill (which should not be new, use it on metal a couple of times beforehand), and drill at very low speed, with minimum pressure on the material. Also, don't forget to put some paper tape on the back side before drilling, this will prevent cracks. 
+
+The most difficult part is attaching the handle. 
+
+The handle itself is a battery contact cleaner in real life, going under the name "Lynx" sometimes, and can be bought at [pepboys](https://www.pepboys.com/lynx-battery-brush/product/9405475) in the US, or [here](https://www.biketeile-service.de/en/electrics/battery/accessoriesforbatteries/3in1batterypostandterminalcleaner.html) in Germany. The one I got from the shop in Germany is [this one](https://www.lampa.it/en/articles/70021-3-in-1-battery-post-and-terminal-cleaner). They sometimes come with white covers which then obviously need painting.
+
+In order to attach the handle to the switch, I bought a 1/4 inch tilt extension set, cut one of those extensions in two parts and welded the male part to the switch. Since the connection between male and female parts of this extension set was too loose for my taste, I welded a nut on top of the female end, and drilled out the thread so the nut holds the axle with the male end better in place. Then I adjusted the female part in length so that it fits exactly into the handle and its rear end touches the end of the handle's inside. That part also got some excess weld points and a few superficial cuts using a cutting disc, in order to make the surface as rough as possible. The final step was to pour some epoxy resin into the handle, put the female part in and ... wait. I repeated that process until the epoxy level was close the the top of the metal part. Beware: There is a hole in the handle on the side of the golden brush where resin might flow out in the process; cover this with tape before starting.
+
+In order to reduce stress on the handle when turning the switch, I switched the spring to a lighter one. Also, I added a washer at the rear end of the switch's axle in order to keep it better in place; without the washer, the small wheel inside the retention mechanism sometimes fell out when turning the switch.
 
 ### Mushroom button
 Allen-Bradley 800T-D with 800T-XA switch block
@@ -37,17 +45,12 @@ Allen-Bradley 800T-D with 800T-XA switch block
 ### Lights
 - Dialco vintage faceted green and red pilot light, 1" diameter. Good luck finding a green one ;)
 
-### Handle
-- Lynx by East Penn Battery Brush (white, needs painting) https://www.pepboys.com/lynx-battery-brush/product/9405475
-- Identical shape, black, distributed through Italian company "Lampa": https://www.biketeile-service.de/en/electrics/battery/accessoriesforbatteries/3in1batterypostandterminalcleaner.html
-
 ### Pot button
 - Leviton 402-6616 Black (not depicted)
 
-
 ### Labels
 
-- Dymo Office Mate II Label Maker 1540 or Rotex 880, with matching font wheel
+- Dymo Office Mate II Label Maker 1540 or Rotex 880, with suitable font wheel
 - Back side: 9mm 
 - Mushroom: 12mm 
 
