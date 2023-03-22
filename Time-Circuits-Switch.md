@@ -1,14 +1,10 @@
 
-(Skeleton page, more to come)
-
-
 ![Front](https://user-images.githubusercontent.com/76924199/226289785-13f291ed-f68e-47fa-9238-6234ffbb438f.jpg)
 ![Back](https://user-images.githubusercontent.com/76924199/226289825-fefdacbc-91b6-43cc-ad7b-bf4feb496173.jpg)
 
-
 This switch is fully compatible with the Time Circuits Display. Rotating the handle fake-powers on/off the TCD, and the "RESET" button triggers a time travel.
 
-I tried to build it exactly like in the movies, which turned out to be a bit difficult as this switch looks different in all of the cars used in the movies. The one currently on exhibition in the [Petersen Museum](https://www.petersen.org/back-to-the-future-dmc-delorean) is the restored A-car, so it *should* be the most authentic one. However, it appears that, during restoration, the switch was taken out of a different car, as it is clearly not the one shown in the very first time travel scene (where Einstein travels one minute into the future, and Doc explains the Time Circuits to Marty). The box looks different, the labels are at a different location, and some more minor differences. Also for the back side, which is hardly every visible in Part I (only at the end, when Marty waits for the alarm to go off), looks different in every time, as does the knob at the very front of the box.
+I tried to build it exactly like in the movies, which turned out to be a bit difficult as this switch looks different in all of the cars used in the movies. The one currently on exhibition in the [Petersen Museum](https://www.petersen.org/back-to-the-future-dmc-delorean) is the restored A-car, so it *should* be the most authentic one. However, it appears that, during restoration, the switch was taken out of a different car, as it is clearly not the one shown in the very first time travel scene (where Einstein travels one minute into the future, and Doc explains the Time Circuits to Marty). The box looks different, the labels are at different locations, and some more minor differences. Also for the back side, which is hardly every visible in Part I (only at the end, when Marty waits for the alarm to go off), looks different in every time, as does the knob at the very front of the box.
 
 After some consideration, I decided to go for the version shown first in the movies, ie in said scene with Einstein.
 
@@ -44,7 +40,7 @@ In order to attach the handle to the switch, I bought a 1/4 inch drive extension
 ![Female attached](https://user-images.githubusercontent.com/76924199/226291389-17c2bccd-e0a0-4267-a834-8ca5c932a1d3.jpg)
 ![Inside handle](https://user-images.githubusercontent.com/76924199/226290630-23a03fd3-7c85-429e-96d2-72fc89273203.jpg)
 
-In order to reduce stress on the handle when turning the switch, I switched the spring to a lighter one. Also, I added a washer at the rear end of the switch's axle in order to keep it better in place; without the washer, the small wheel inside the retention mechanism sometimes fell out when turning the switch.
+In order to reduce stress on the handle when turning the switch, I exchanged the spring with a weaker one. Also, I added a washer at the rear end of the switch's axle in order to keep it better in place; without the washer, the small wheel inside the retention mechanism sometimes fell out when turning the switch.
 
 ### Mushroom button
 Allen-Bradley 800T-D with 800T-XA switch block
