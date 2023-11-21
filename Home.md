@@ -1,5 +1,5 @@
 
-[My TFC Switch](https://github.com/realA10001986/Time-Circuits-Display/wiki/TFC-Switch)
+[My TFC Switch](https://github.com/realA10001986/TFC-Switch)
 
 ![TFC Switch](https://user-images.githubusercontent.com/76924199/226289785-13f291ed-f68e-47fa-9238-6234ffbb438f.jpg)
 
