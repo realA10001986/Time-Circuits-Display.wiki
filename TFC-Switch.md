@@ -20,6 +20,8 @@ I used a Teko model 384, which is approx. 7mm shorter and 7mm lower than the Rad
 - https://www.soselectronic.com/en/products/teko/384-18-298999
 - https://www.anteipaolucci.it/contenitori-metallici/contenitore-in-alluminio-203x160x695mm-teko-384-7838.html#
 
+Update: [CircuitSetup](https://circuitsetup.us/product/tfc-drive-switch-aluminum-enclosure/a) offers pre-cut/drilled boxes.
+
 ### Dayton Switch
 
 These switches are still made and available at [Grainger](https://www.grainger.com/product/DAYTON-Drum-Switch-Maintained-Reversing-2X442).
